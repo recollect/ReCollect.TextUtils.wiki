@@ -14,6 +14,7 @@
 * Colchester, Truro and Stewiacke’s Residential Collection: [Cyberwidget](https://colchester.recollect.net#rc-testing=staging;rc-place=0) [Original](https://colchester.recollect.net#rc-place=0)
 * City of Columbus: [Cyberwidget](https://columbus.recollect.net#rc-testing=staging;rc-place=0) [Original](https://columbus.recollect.net#rc-place=0)
 * City of Coquitlam: [Cyberwidget](https://coquitlam.recollect.net#rc-testing=staging;rc-place=0) [Original](https://coquitlam.recollect.net#rc-place=0)
+
 ## Tim
 * Capital Regional District: [Cyberwidget](https://crd.recollect.net#rc-testing=staging;rc-place=0) [Original](https://crd.recollect.net#rc-place=0)
 * Dawson Creek: [Cyberwidget](https://dawsoncreek.recollect.net#rc-testing=staging;rc-place=0) [Original](https://dawsoncreek.recollect.net#rc-place=0)
@@ -22,6 +23,7 @@
 * City of Fort Worth: [Cyberwidget](https://fortworth.recollect.net#rc-testing=staging;rc-place=0) [Original](https://fortworth.recollect.net#rc-place=0)
 * Fundy Region: [Cyberwidget](https://fundy.recollect.net#rc-testing=staging;rc-place=0) [Original](https://fundy.recollect.net#rc-place=0)
 * Gresham: [Cyberwidget](https://gresham.recollect.net#rc-testing=staging;rc-place=0) [Original](https://gresham.recollect.net#rc-place=0)
+
 ## Luke
 * Halton Region: [Cyberwidget](https://halton.recollect.net#rc-testing=staging;rc-place=0) [Original](https://halton.recollect.net#rc-place=0)
 * City of Hilliard: [Cyberwidget](https://hilliard.recollect.net#rc-testing=staging;rc-place=0) [Original](https://hilliard.recollect.net#rc-place=0)
@@ -32,6 +34,7 @@
 * City of Loveland: [Cyberwidget](https://loveland.recollect.net#rc-testing=staging;rc-place=0) [Original](https://loveland.recollect.net#rc-place=0)
 * City of Lowell: [Cyberwidget](https://lowell.recollect.net#rc-testing=staging;rc-place=0) [Original](https://lowell.recollect.net#rc-place=0)
 * MultiMaterial BC: [Cyberwidget](https://mmbc.recollect.net#rc-testing=staging;rc-place=0) [Original](https://mmbc.recollect.net#rc-place=0)
+
 ## Watson
 * MTM Waste Management Solutions: [Cyberwidget](https://mtm.recollect.net#rc-testing=staging;rc-place=0) [Original](https://mtm.recollect.net#rc-place=0)
 * Regional District of Nanaimo: [Cyberwidget](https://nanaimordn.recollect.net#rc-testing=staging;rc-place=0) [Original](https://nanaimordn.recollect.net#rc-place=0)
@@ -43,6 +46,7 @@
 * Port Coquitlam: [Cyberwidget](https://portcoquitlam.recollect.net#rc-testing=staging;rc-place=0) [Original](https://portcoquitlam.recollect.net#rc-place=0)
 * City of Port Moody: [Cyberwidget](https://portmoody.recollect.net#rc-testing=staging;rc-place=0) [Original](https://portmoody.recollect.net#rc-place=0)
 * Town of Qualicum Beach: [Cyberwidget](https://qualicumbeach.recollect.net#rc-testing=staging;rc-place=0) [Original](https://qualicumbeach.recollect.net#rc-place=0)
+
 ## Chloe
 * RDOS and Member Municipality Collection Information: [Cyberwidget](https://rdos.recollect.net#rc-testing=staging;rc-place=0) [Original](https://rdos.recollect.net#rc-place=0)
 * Recology GoldenGate: [Cyberwidget](https://recology-1001.recollect.net#rc-testing=staging;rc-place=0) [Original](https://recology-1001.recollect.net#rc-place=0)
@@ -51,6 +55,7 @@
 * Recology Auburn: [Cyberwidget](https://recology-1004.recollect.net#rc-testing=staging;rc-place=0) [Original](https://recology-1004.recollect.net#rc-place=0)
 * Recology Vacaville Solano: [Cyberwidget](https://recology-1005.recollect.net#rc-testing=staging;rc-place=0) [Original](https://recology-1005.recollect.net#rc-place=0)
 * Recology Humboldt County: [Cyberwidget](https://recology-1006.recollect.net#rc-testing=staging;rc-place=0) [Original](https://recology-1006.recollect.net#rc-place=0)
+
 ## Kevin
 * Recology Vallejo/Recology American Canyon: [Cyberwidget](https://recology-1007.recollect.net#rc-testing=staging;rc-place=0) [Original](https://recology-1007.recollect.net#rc-place=0)
 * Recology Dixon: [Cyberwidget](https://recology-1009.recollect.net#rc-testing=staging;rc-place=0) [Original](https://recology-1009.recollect.net#rc-place=0)
@@ -69,6 +74,7 @@
 * City of Roseville: [Cyberwidget](https://roseville.recollect.net#rc-testing=staging;rc-place=0) [Original](https://roseville.recollect.net#rc-place=0)
 * Royal Recycle & Disposal: [Cyberwidget](https://royal.recollect.net#rc-testing=staging;rc-place=0) [Original](https://royal.recollect.net#rc-place=0)
 * District of Saanich: [Cyberwidget](https://saanich.recollect.net#rc-testing=staging;rc-place=0) [Original](https://saanich.recollect.net#rc-place=0)
+
 ## Shahed
 * Sacramento County: [Cyberwidget](https://saccounty.recollect.net#rc-testing=staging;rc-place=0) [Original](https://saccounty.recollect.net#rc-place=0)
 * City of Saskatoon: [Cyberwidget](https://saskatoon.recollect.net#rc-testing=staging;rc-place=0) [Original](https://saskatoon.recollect.net#rc-place=0)
